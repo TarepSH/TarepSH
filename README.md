@@ -1,25 +1,16 @@
 <p align="center">
-  <img src="./avatar.svg" width="160" alt="TarepSH profile icon">
+  <img src="./avatar.svg" width="128" alt="TS monogram">
 </p>
 
-<h1 align="center">Hi, I'm TarepSH</h1>
+<h1 align="center">Hi, I'm Tarek</h1>
 
 <p align="center">
-  MIS &amp; Data · Humanitarian-focused collaboration
+  Senior Data Engineer · Norwegian Refugee Council<br>
+  <a href="https://tarepsh.github.io/">Website</a> · <a href="https://www.linkedin.com/in/tchikhalshabab/">LinkedIn</a>
 </p>
 
-## About
+I build data systems for humanitarian teams, from the pipelines that process registrations to the dashboards that track who received assistance.
 
-- Interested in Management Information Systems and data
-- Open to collaboration on data projects supporting humanitarian work
-- Learning, building, and sharing useful solutions
+In Ukraine, my pipelines handled more than 2 million registration requests for cash assistance. In Sudan, I built a shared data platform for more than a dozen NGO partners.
 
-## Interests
-
-- Data analysis and reporting
-- Management information systems
-- Technology for humanitarian and social impact
-
-## Connect
-
-- GitHub: [@TarepSH](https://github.com/TarepSH)
+I work mainly with **Python, Azure, PostgreSQL and MongoDB**. I'm open to collaborating on humanitarian data projects.

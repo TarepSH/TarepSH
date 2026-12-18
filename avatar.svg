@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="title description">
-  <title id="title">TarepSH profile icon</title>
-  <desc id="description">A blue geometric icon with the initials T S.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563eb"/>
-      <stop offset="1" stop-color="#0f172a"/>
-    </linearGradient>
-  </defs>
-  <rect width="320" height="320" rx="160" fill="url(#background)"/>
-  <circle cx="160" cy="160" r="118" fill="none" stroke="#93c5fd" stroke-width="8" opacity="0.75"/>
-  <path d="M78 112h164v32h-66v124h-32V144H78z" fill="#fff"/>
-  <path d="M185 186c10-10 24-16 40-16 22 0 38 12 38 30 0 26-31 34-31 34h-35c0-25 30-31 30-31-5-5-13-8-23-8-8 0-14 3-19 7z" fill="#93c5fd"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">TS monogram</title>
+  <circle cx="128" cy="128" r="128" fill="#102342"/>
+  <path fill="#fff" d="M44 71H131V96H101V184H74V96H44Z"/>
+  <path fill="#52E2D0" d="M161 71H212V96H166V115H192L212 135V164L192 184H138V159H186V140H160L140 120V92Z"/>
 </svg>
