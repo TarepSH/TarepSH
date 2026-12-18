@@ -1,9 +1,25 @@
-- 👋 Hi, I’m @TarepSH
-- 👀 I’m interested in MIS and Data
-- 💞️ I’m looking to collaborate on Data in humanitarian work 
-- 📫 How to reach me @tarepsh 
+<p align="center">
+  <img src="./avatar.svg" width="160" alt="TarepSH profile icon">
+</p>
 
-<!---
-TarepSH/TarepSH is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<h1 align="center">Hi, I'm TarepSH</h1>
+
+<p align="center">
+  MIS &amp; Data · Humanitarian-focused collaboration
+</p>
+
+## About
+
+- Interested in Management Information Systems and data
+- Open to collaboration on data projects supporting humanitarian work
+- Learning, building, and sharing useful solutions
+
+## Interests
+
+- Data analysis and reporting
+- Management information systems
+- Technology for humanitarian and social impact
+
+## Connect
+
+- GitHub: [@TarepSH](https://github.com/TarepSH)
