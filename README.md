@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Tarek</h1>
 
 <p align="center">
-  Senior Data Engineer · Norwegian Refugee Council<br>
+  Senior Data Engineer<br>
   <a href="https://tarepsh.github.io/">Website</a> · <a href="https://www.linkedin.com/in/tchikhalshabab/">LinkedIn</a>
 </p>
 
